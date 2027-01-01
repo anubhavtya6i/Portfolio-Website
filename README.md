@@ -1,16 +1,16 @@
 # Portfolio-Website
 Author - Anubhav Tyagi 
 <br>
-Front-end Developer 
+Software Engineer
 
 A modern, responsive portfolio website built to showcase my technical skills, professional projects, and creative journey. This site features a clean user interface with a focus on performance and accessibility.
 
 ### Key Features
-*   **Responsive Design:** Fully optimized for mobile, tablet, and desktop viewing.
-*   **Dark Mode Support:** A toggleable theme for improved user experience in low-light environments for better experience.
-*   **Project Showcase:** Dynamic display of work with links to GitHub repositories and live demos.
-*   **Smooth Navigation:** Interactive elements and smooth scrolling for a seamless browsing experience.
-*   **Contact Integration:** Functional contact section for professional inquiries.
+*   **Classic Design:** Caslon type and flat primary colours, inspired by Oliver Byrne's 1847 edition of Euclid.
+*   **Interactive Theorem:** Drag the corner of the triangle in the hero to see Pythagoras hold (mouse, touch or arrow keys).
+*   **Light and Dark Themes:** Follows the system setting, and remembers the visitor's choice.
+*   **Project Case Studies:** NULLRAID in detail, and LegacyVault.
+*   **Responsive:** Laid out for mobile, tablet and desktop.
 
 ### Tech Stack
 *   **Structure:** HTML5
@@ -21,3 +21,4 @@ A modern, responsive portfolio website built to showcase my technical skills, pr
 - index.html :      Main landing page
 - style.css  :     Custom styles and dark mode variables
 - script.js  :     Theme switching and UI interactions
+- images/    :     Project screenshots

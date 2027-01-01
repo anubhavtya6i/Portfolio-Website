@@ -1,145 +1,267 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Anubhav Tyagi | Professional Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Anubhav Tyagi | Software Engineer</title>
+    <meta name="description" content="Anubhav Tyagi is a full stack software engineer. Selected work: NULLRAID, a penetration testing company site, and LegacyVault, a digital legacy platform.">
+    <meta name="theme-color" content="#fafaf7">
+    <script>
+        // Set the theme before first paint so the page never flashes the wrong one.
+        (function () {
+            var saved = null;
+            try { saved = localStorage.getItem('theme'); } catch (e) {}
+            var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+            document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+        })();
+    </script>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23d3321f' d='M2 28 16 3v25z'/%3E%3Cpath fill='%231d4f9f' d='M16 3l14 25H16z'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-   
-<nav>
-    <div class="nav-brand">AT.</div>
+<a class="skip" href="#main">Skip to content</a>
 
-    <button class="menu-toggle" id="menu-toggle"
-        aria-label="Open navigation menu"
-        aria-expanded="false">
-        ☰
-    </button>
-
-    <div class="nav-links" id="nav-links">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#services">Services</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-
-        <button id="theme-toggle" class="theme-btn"
-            aria-label="Toggle Dark Mode">🌙</button>
+<header class="site-head">
+    <div class="wrap head-row">
+        <a class="brand" href="#top">
+            <svg viewBox="0 0 32 28" aria-hidden="true"><path class="f-red" d="M1 27 16 1v26z"/><path class="f-blue" d="M16 1l15 26H16z"/></svg>
+            Anubhav Tyagi
+        </a>
+        <nav id="nav" class="nav" aria-label="Main">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button id="theme-toggle" class="theme-btn" type="button">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path fill="currentColor" d="M10 1.5a8.5 8.5 0 0 1 0 17z"/></svg>
+            <span>Dark</span>
+        </button>
+        <button id="menu-toggle" class="menu-btn" type="button" aria-controls="nav" aria-expanded="false">Menu</button>
     </div>
-</nav>
+</header>
 
-    <header class="hero">
-        <div class="hero-content">
-            <h1>Hi, I'm <span class="highlight">Anubhav Tyagi</span></h1>
-            <p class="subtitle">Software Engineer</p>
-            <a href="#contact" class="cta-btn">Let's Work Together</a>
-        </div>
-    </header>
-
-    <section id="about" class="container">
-        <h2 class="section-title">About Me</h2>
-        <div class="about-content">
-            <p>
-                I am a lifelong learner with an insatiable curiosity for how things work. My journey in technology is driven by a passion for continuous improvement and the thrill of turning an idea into a functional, deployed reality.
-
-While I have a strong foundation in Full Stack Development, what truly defines me is my ability to adapt to new challenges and pick up new tools on the fly. I approach every project with a "first principles" mindset, 
-seeking to understand the why before diving into the how. I am currently seeking opportunities where I can contribute to meaningful projects, collaborate with experienced mentors, and grow into a versatile engineer who leaves every codebase better than I found it.
-When I step away from the keyboard, you can usually find me at the gym, fueled by slowed and reverb tracks to keep my motivation high and maintain a balanced lifestyle. 
+<main id="main">
+    <section class="hero wrap" id="top">
+        <div class="hero-text">
+            <h1>Anubhav Tyagi</h1>
+            <p class="hero-line">Software engineer, building full stack products from first principles.</p>
+            <p class="actions">
+                <a class="btn" href="#projects">See my projects</a>
+                <a class="link" href="#contact">Get in touch</a>
             </p>
-            <!-- <p>
-                When I step away from the keyboard, you can usually find me at the gym, fueled by slowed and reverb tracks to keep my motivation high and maintain a balanced lifestyle. 
-            </p> -->
+        </div>
+
+        <figure class="theorem">
+            <svg id="theorem" viewBox="-116 -258 432 474" role="group" aria-label="Right triangle with a square drawn on each side">
+                <polygon id="sq-c" class="f-yellow"/>
+                <polygon id="sq-a" class="f-red"/>
+                <polygon id="sq-b" class="f-blue"/>
+                <path id="arc" class="arc" d="M0 0A100 100 0 0 1 200 0"/>
+                <polygon id="tri" class="f-ink"/>
+                <text id="t-a" class="on-red"></text>
+                <text id="t-b" class="on-blue"></text>
+                <text id="t-c" class="on-yellow" x="100" y="100">100</text>
+                <g id="handle" class="handle" tabindex="0" role="slider" aria-label="Move the right-angled corner" aria-valuemin="25" aria-valuemax="155">
+                    <circle class="hit" r="30"/>
+                    <circle class="knob" r="10"/>
+                </g>
+            </svg>
+            <figcaption>
+                <strong id="sum" class="sum"></strong>
+                Drag the corner. The red and blue squares always add up to the yellow one.
+            </figcaption>
+        </figure>
+    </section>
+
+    <section id="about" class="section wrap split">
+        <h2>About</h2>
+        <div class="prose">
+            <p class="initial">I am a lifelong learner with an insatiable curiosity for how things work. My journey in technology is driven by a passion for continuous improvement and the thrill of turning an idea into a functional, deployed reality.</p>
+            <p>While I have a strong foundation in full stack development, what truly defines me is my ability to adapt to new challenges and pick up new tools on the fly. I approach every project with a “first principles” mindset, seeking to understand the why before diving into the how.</p>
+            <p>I am currently seeking opportunities where I can contribute to meaningful projects, collaborate with experienced mentors, and grow into a versatile engineer who leaves every codebase better than I found it.</p>
+            <p>When I step away from the keyboard, you can usually find me at the gym, fueled by slowed and reverb tracks.</p>
         </div>
     </section>
 
-    <section id="skills" class="container bg-alt">
-        <h2 class="section-title">Technical Skills</h2>
-        <div class="skills-grid">
-            <div class="skill-card">
-                <h3>Front-End</h3>
-                <ul>
-                    <li>HTML5 & CSS3</li>
-                    <li>JavaScript (ES6+)</li>
-                    <li>React.js</li>
-                    <li>Next.js</li>
-                </ul>
+    <section id="skills" class="section wrap split">
+        <h2>Skills</h2>
+        <dl class="rows">
+            <div>
+                <dt><svg viewBox="0 0 24 24" aria-hidden="true"><path class="f-red" d="M12 2l11 20H1z"/></svg>Front end</dt>
+                <dd>HTML5 and CSS3, JavaScript (ES6+), React.js, Next.js</dd>
             </div>
-            <div class="skill-card">
-                <h3>Back-End & DB</h3>
-                <ul>
-                    <li>Java</li>
-                    <li>Spring Boot</li>
-                    <li>PostgreSQL & SQL</li>
-                </ul>
+            <div>
+                <dt><svg viewBox="0 0 24 24" aria-hidden="true"><path class="f-blue" d="M2 2h20v20H2z"/></svg>Back end and data</dt>
+                <dd>Java, Spring Boot, PHP, PostgreSQL and SQL</dd>
             </div>
-            <div class="skill-card">
-                <h3>Problem Solving & AI</h3>
-                <ul>
-                    <li><strong>DSA:</strong> Solved 100+ LeetCode problems (tackling challenges like #34, #54, and #997)</li>
-                    <li><strong>Patterns:</strong> Mastered binary search and cyclic sort</li>
-                    <li>AI & RESTful API Integration</li>
-                </ul>
+            <div>
+                <dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle class="f-yellow" cx="12" cy="12" r="11"/></svg>Problem solving</dt>
+                <dd>100+ LeetCode problems solved in Java, with a focus on binary search and cyclic sort. <a href="https://github.com/anubhavtya6i/Leetcode-Solutions">Read the solutions</a></dd>
             </div>
+            <div>
+                <dt><svg viewBox="0 0 24 24" aria-hidden="true"><path class="f-ink" d="M7 2h10l6 10-6 10H7L1 12z"/></svg>Integration</dt>
+                <dd>AI services and RESTful APIs</dd>
+            </div>
+        </dl>
+    </section>
+
+    <section id="services" class="section wrap split">
+        <h2>Services</h2>
+        <div class="services">
+            <article>
+                <h3>Web development</h3>
+                <p>Responsive, fast and accessible web applications tailored to your business needs.</p>
+            </article>
+            <article>
+                <h3>Backend architecture</h3>
+                <p>Secure, scalable server-side systems and APIs using Spring Boot and Node.js.</p>
+            </article>
+            <article>
+                <h3>Database management</h3>
+                <p>PostgreSQL databases, structured and optimized for performance.</p>
+            </article>
         </div>
     </section>
 
-    <section id="services" class="container">
-        <h2 class="section-title">Services Offered</h2>
-        <div class="services-grid">
-            <div class="service-card">
-                <h3>Web Development</h3>
-                <p>Building responsive, fast, and accessible web applications tailored to your business needs.</p>
-            </div>
-            <div class="service-card">
-                <h3>Backend Architecture</h3>
-                <p>Designing secure and scalable server-side systems and APIs using Spring Boot and Node.js.</p>
-            </div>
-            <div class="service-card">
-                <h3>Database Management</h3>
-                <p>Structuring and optimizing PostgreSQL databases for performance.</p>
-            </div>
+    <section id="projects" class="projects">
+        <div class="wrap">
+            <h2>Projects</h2>
+
+            <article class="project" aria-labelledby="nullraid-title">
+                <header class="project-head">
+                    <h3 id="nullraid-title">NULLRAID</h3>
+                    <div>
+                        <p class="lead">The website and client portal for a penetration testing company that finds weaknesses in web applications before attackers do.</p>
+                        <p class="actions">
+                            <a class="btn" href="https://nullraid.com">Visit nullraid.com</a>
+                            <a class="link" href="https://nullraid.com/sample-report">View the sample report</a>
+                        </p>
+                    </div>
+                </header>
+
+                <a class="shot" href="https://nullraid.com" tabindex="-1" aria-hidden="true">
+                    <img class="only-light" src="images/nullraid-light.jpg" width="1600" height="1000" alt="" loading="lazy">
+                    <img class="only-dark" src="images/nullraid-dark.jpg" width="1600" height="1000" alt="" loading="lazy">
+                </a>
+
+                <div class="split">
+                    <h4>The problem</h4>
+                    <div class="prose">
+                        <p>SaaS teams ship every week, and each release can open a new way in. An automated scan hands them a long list with no sense of what matters. NULLRAID offers testing led by people, uses AI to help analyse and draft, and has an analyst review every key finding.</p>
+                        <p>The site has to explain that clearly, earn the trust of technical buyers, and take in audit requests safely.</p>
+                    </div>
+                </div>
+
+                <div class="split">
+                    <h4>How an assessment runs</h4>
+                    <ol class="stages">
+                        <li><svg viewBox="-50 -50 100 100" aria-hidden="true" data-sides="3" class="f-red"></svg><b>Test</b><span>Assess the site within an agreed scope.</span></li>
+                        <li><svg viewBox="-50 -50 100 100" aria-hidden="true" data-sides="4" class="f-blue"></svg><b>Verify</b><span>Confirm each weakness by hand.</span></li>
+                        <li><svg viewBox="-50 -50 100 100" aria-hidden="true" data-sides="5" class="f-yellow"></svg><b>Analyse</b><span>Organise findings and weigh the risk, with AI help.</span></li>
+                        <li><svg viewBox="-50 -50 100 100" aria-hidden="true" data-sides="6" class="f-red"></svg><b>Report</b><span>Write up evidence and remediation advice.</span></li>
+                        <li><svg viewBox="-50 -50 100 100" aria-hidden="true" data-sides="8" class="f-blue"></svg><b>Fix</b><span>Support the client and track progress.</span></li>
+                        <li><svg viewBox="-50 -50 100 100" aria-hidden="true" data-sides="60" class="f-yellow"></svg><b>Retest</b><span>Check that the weakness is really gone.</span></li>
+                    </ol>
+                </div>
+
+                <div class="split">
+                    <h4>What’s inside</h4>
+                    <div class="parts">
+                        <section>
+                            <h5>A PHP site with one front door</h5>
+                            <p>A single front controller routes every page, sets its title and description, and returns a proper 404. Page copy lives in a JSON file, apart from the templates.</p>
+                        </section>
+                        <section>
+                            <h5>A guarded audit request form</h5>
+                            <p>Each request passes a CSRF token check, a honeypot, a timing check and a rate limit, then full validation on the server. It also works with JavaScript turned off.</p>
+                        </section>
+                        <section>
+                            <h5>An interactive sample report</h5>
+                            <p>Visitors can explore four fictional findings, follow each attack path, and download the report as a PDF. The PDF is generated in plain PHP with no library.</p>
+                        </section>
+                        <section>
+                            <h5>A client portal sign-in</h5>
+                            <p>The sign-in page has inline validation, a password reveal, a Caps Lock hint and a live access map. Its error messages never reveal whether an account exists.</p>
+                        </section>
+                    </div>
+                </div>
+
+                <div class="split">
+                    <h4>Status and stack</h4>
+                    <dl class="rows">
+                        <div><dt>Live now</dt><dd>Company site, audit requests, sample report and client access requests</dd></div>
+                        <div><dt>In development</dt><dd>Client portal and the AI platform for tracking assessments and fixes</dd></div>
+                        <div><dt>Built with</dt><dd>PHP, JavaScript, HTML, CSS, JSON content and the Resend email API</dd></div>
+                    </dl>
+                </div>
+            </article>
+
+            <article class="project" aria-labelledby="legacy-title">
+                <header class="project-head">
+                    <h3 id="legacy-title">LegacyVault</h3>
+                    <div>
+                        <p class="lead">An AI-powered asset and digital legacy management system. It keeps everything a person owns in one secure place, and lets trusted people reach it when they need to.</p>
+                        <p class="actions"><a class="btn" href="https://github.com/anubhavtya6i/LegacyVault-">View the code</a></p>
+                    </div>
+                </header>
+
+                <div class="legacy">
+                    <figure>
+                        <div class="vault" role="img" aria-label="A square divided into stocks, real estate, mutual funds, gold and loans">
+                            <span class="v1">Stocks</span><span class="v2">Real estate</span><span class="v3">Mutual funds</span><span class="v4">Gold</span><span class="v5">Loans</span>
+                        </div>
+                        <figcaption>Many holdings, one vault.</figcaption>
+                    </figure>
+                    <div class="parts">
+                        <section>
+                            <h5>Every asset together</h5>
+                            <p>Stocks, mutual funds, real estate, gold and loans are stored, organized and managed in one place.</p>
+                        </section>
+                        <section>
+                            <h5>Expense tracking</h5>
+                            <p>Day-to-day spending sits beside long-term assets, so the whole financial picture is visible.</p>
+                        </section>
+                        <section>
+                            <h5>Controlled access</h5>
+                            <p>Designed around secure authentication and role-based access control.</p>
+                        </section>
+                        <section>
+                            <h5>Digital inheritance</h5>
+                            <p>Authorized legacy access means critical records are not lost when a family needs them most.</p>
+                        </section>
+                    </div>
+                </div>
+            </article>
         </div>
     </section>
 
-    <section id="projects" class="container bg-alt">
-        <h2 class="section-title">Featured Projects</h2>
-        <div class="projects-grid">
-            <div class="project-card">
-                <h3>LegacyVault</h3>
-                <p>AI-Powered Asset & Digital Legacy Management System
-
-Developing a secure full-stack platform that enables users to Track Finance Expenses and store, organize, and manage financial assets such as stocks, mutual funds, real estate, gold, and loans in one place. The system incorporates secure authentication, role-based access control, and authorized legacy access to ensure critical asset information can be accessed by trusted individuals when needed.
-
-The project aims to solve the challenge of asset tracking and digital inheritance by combining Expense Tracker , financial management, security, and user-centric design into a single platform.
-.</p>
-            </div>
-             <div class="project-card">
-                <h3>AI Career Copilot</h3>
-                <p>An AI-powered career management platform designed to simplify the job preparation journey for students and fresh graduates. It brings career recommendations, skill-gap analysis, AI-powered resume evaluation, job matching, personalized learning roadmaps, and application tracking into one platform. Its goal is to help students make informed career decisions, improve their employability, and manage their entire placement journey from a single dashboard.</p>
-            </div>
-        </div>
+    <section id="testimonials" class="section wrap">
+        <h2 class="visually-hidden">Client feedback</h2>
+        <figure class="quote">
+            <blockquote>“Anubhav is an exceptional developer who transformed our vague ideas into a fully functional, beautiful web application. Highly recommended!”</blockquote>
+            <figcaption>Pankaj Kumar, Startup Founder</figcaption>
+        </figure>
     </section>
 
-    <section id="testimonials" class="container">
-        <h2 class="section-title">Client Feedback</h2>
-        <div class="testimonial-card">
-            <p>"Anubhav is an exceptional developer who transformed our vague ideas into a fully functional, beautiful web application. Highly recommended!"</p>
-            <h4>— Pankaj Kumar, Startup Founder</h4>
+    <section id="contact" class="contact">
+        <div class="wrap">
+            <h2>Let’s get in touch</h2>
+            <p>I’m open to new opportunities. Whether you have a project idea, a question, or just want to say hi, my inbox is always open.</p>
+            <a class="mail" href="mailto:anubhavtyagi.work@outlook.com?subject=Hello%20from%20your%20portfolio">anubhavtyagi.work<wbr>@outlook.com</a>
         </div>
     </section>
+</main>
 
-    <section id="contact" class="container bg-alt text-center">
-    <h2 class="section-title">Let's Get in Touch</h2>
-    <p class="contact-text">I'm currently open to new opportunities. Whether you have a project idea, a question, or just want to say hi, my inbox is always open.</p>
-    <a href="mailto:anubhavtyagi.work@outlook.com?subject=Hello%20from%20your%20portfolio" class="cta-btn">Say Hello!</a>
-</section>
+<footer class="wrap foot">
+    <p>&copy; <span id="year">2027</span> Anubhav Tyagi</p>
+    <p><a href="https://github.com/anubhavtya6i">GitHub</a> <a href="#top">Back to top</a></p>
+</footer>
 
-    <footer>
-        <p>&copy; 2026 Anubhav Tyagi. All rights reserved.</p>
-        <a href="#" class="back-to-top">↑ Back to Top</a>
-    </footer>
-
-    <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
